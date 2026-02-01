@@ -1,0 +1,13 @@
+// Routing Configuration for Ex27 - Fake Store API with Bootstrap Cards
+
+// Add this to app-routing.module.ts:
+import { Ex27 } from './ex27/ex27';
+
+const routes: Routes = [
+  // ... existing routes
+  { path: 'ex27', component: Ex27 }, 
+  // ... other routes
+];
+
+// Note: Ex27 is a standalone component, import it directly in routes
+// Make sure to import HttpClientModule in app.module.ts
